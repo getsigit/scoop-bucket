@@ -1,16 +1,16 @@
 {
-    "version": "1.7.10",
+    "version": "1.7.11",
     "description": "A modular local inference LLM coding agent. Core component of siGit Factory.",
     "homepage": "https://sigit.si/code",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/getsigit/sigit/releases/download/v1.7.10/sigit-win-amd64.exe#/sigit.exe",
-            "hash": "332057a6219dfdf2fdce1e515b80a1c75912ec34723b28e4816071e6aa751afc"
+            "url": "https://github.com/getsigit/sigit/releases/download/v1.7.11/sigit-win-amd64.exe#/sigit.exe",
+            "hash": "5a39ebe1b4a4ea77d7f2e9b50d6112e719f19f81cb4da9f969684d5341b3e3ac"
         },
         "arm64": {
-            "url": "https://github.com/getsigit/sigit/releases/download/v1.7.10/sigit-win-arm64.exe#/sigit.exe",
-            "hash": "ec2452dc1eef001ed85f7ab0efb58db5cec52dfebcf261021e6d1715a56f92d1"
+            "url": "https://github.com/getsigit/sigit/releases/download/v1.7.11/sigit-win-arm64.exe#/sigit.exe",
+            "hash": "564e02799b6b315dd81c569a561f2a98a357c4acd0b2d0fa24e4d5161170afd0"
         }
     },
     "bin": "sigit.exe",
